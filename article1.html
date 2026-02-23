@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Beginning of Everything – MyStory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --pink-light: #fce4ec;
+      --pink-mid: #f8bbd0;
+      --pink-deep: #e91e8c;
+      --pink-soft: #f48fb1;
+      --pink-pale: #fff0f5;
+      --text-dark: #3a1a2e;
+      --text-mid: #7a4a62;
+      --white: #ffffff;
+    }
+    body { font-family: 'Lato', sans-serif; background: var(--pink-pale); color: var(--text-dark); }
+
+    header {
+      position: sticky; top: 0; z-index: 100;
+      display: flex; align-items: center;
+      padding: 18px 48px;
+      background: rgba(255,240,245,0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--pink-mid);
+    }
+
+    .btn-back {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 28px; border-radius: 50px;
+      background: linear-gradient(135deg, var(--pink-soft), var(--pink-deep));
+      color: var(--white);
+      font-family: 'Lato', sans-serif; font-size: 0.85rem; font-weight: 700;
+      letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 16px rgba(233,30,140,0.25);
+    }
+    .btn-back:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(233,30,140,0.35); }
+    .btn-back svg { width: 16px; height: 16px; }
+
+    .article-wrap {
+      max-width: 760px;
+      margin: 60px auto 100px;
+      padding: 0 24px;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .article-tag {
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 2.5px;
+      text-transform: uppercase; color: var(--pink-deep);
+      margin-bottom: 16px; display: block;
+    }
+
+    .article-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700; line-height: 1.2;
+      color: var(--text-dark); margin-bottom: 24px;
+    }
+
+    .article-meta {
+      display: flex; align-items: center; gap: 20px;
+      font-size: 0.85rem; color: var(--text-mid);
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--pink-mid);
+    }
+
+    .article-meta span { display: flex; align-items: center; gap: 6px; }
+
+    .article-img {
+      width: 100%; border-radius: 20px;
+      height: 400px; object-fit: cover;
+      margin-bottom: 44px;
+      box-shadow: 0 8px 40px rgba(233,30,140,0.15);
+    }
+
+    .article-body p {
+      font-size: 1.05rem; line-height: 1.9;
+      color: var(--text-dark); margin-bottom: 24px;
+      font-weight: 300;
+      text-align: justify;
+    }
+
+    .article-body p:first-child::first-letter {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem; font-weight: 700;
+      color: var(--pink-deep);
+      float: left; line-height: 0.8;
+      margin-right: 12px; margin-top: 8px;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 14px 20px; }
+      .article-img { height: 220px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="stories.html" class="btn-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+      Kembali
+    </a>
+  </header>
+
+  <div class="article-wrap">
+    <span class="article-tag">Article I</span>
+    <h1 class="article-title">Why Does Shinichi Kudo in the Anime Detective Conan Become Obsessed with Murder Cases?</h1>
+    <div class="article-meta">
+      <span>📅 22 Februari 2026</span>
+      <span>✍️ By: Kirania Zakiyyah Maharani</span>
+    </div>
+    <img class="article-img" src="shinichi.jpg" />
+    <div class="article-body">
+      <p>Shinichi Kudo is the main character in the anime series Detective Conan by Aoyama Gosho. As the main character in a mystery and puzzle-themed anime series, Shinichi Kudo is portrayed as an unusual character. Rather than depicting Shinichi Kudo as a typical high school student filled with the dynamics of friendship or romance, Aoyama Gosho chose to make Shinichi Kudo a character of extraordinary intelligence. Furthermore, Shinichi Kudo is also portrayed as a character who is deeply fascinated by murder cases. Nearly every appearance of Shinichi Kudo in Detective Conan revolves around murder cases involving complex deduction processes, motive analysis, and the unmasking of criminals. This portrayal of Shinichi Kudo raises an interesting question: Is Shinichi Kudo's fascination with murder cases merely a narrative necessity, or are there developmental factors that influence this fascination?</p>
+      <p>From the perspective of Guidance and Counseling, the phenomenon present in Shinichi Kudo's character cannot be regarded as a mere narrative necessity, but rather as the result of interaction with the family environment, cognitive capacity, and the process of adolescent identity formation. In fact, Shinichi Kudo's character serves as a compelling example of how an individual's interests and career direction can be shaped from an early age through modeling, cognitive ability, and self-identity formation.</p>
+      <p>Bandura's Theory, proposed by Albert Bandura, explains that individuals learn through observation of significant figures in their environment. This theory is further illustrated by the "Bobo Doll" experiment, which demonstrated that children tend to imitate the behavior of adults based on brief observation alone, particularly when those adults hold significant social status.</p>
+      <p>In the context of Shinichi Kudo's character, he is depicted as growing up in an environment that strongly supports the development of investigative interests. Shinichi Kudo's father, Yusaku Kudo, is a world-renowned mystery novelist with remarkable deductive abilities. This aligns with Bandura's theory, from a young age, Shinichi Kudo had been observing an important figure in his family, namely Yusaku Kudo, who almost daily discussed cases, read criminal literature, and directly demonstrated analytical thinking processes. Not only that, his father also frequently gave young Shinichi simple puzzles that further sharpened his interest and problem-solving abilities. As a result, through this consistent modeling, a cognitive schema was formed in Shinichi Kudo that mysteries are intriguing intellectual challenges worth solving. This serves as strong evidence that the family environment plays an important role in shaping an individual's interests and developmental direction.</p>
+      <p>Furthermore, Jean Piaget's theory of cognitive development also has relevance to Shinichi Kudo's character. Jean Piaget explains that an individual's thinking abilities are divided into 4 major stages: sensorimotor (ages 0–2), preoperational (ages 2–7), concrete operational (ages 8–11), and formal operational (ages 11 and above). The sensorimotor stage explains that individuals learn through motor experiences and their senses. Then, the preoperational stage explains that individuals develop through language and symbolic abilities, but have not yet developed logical thinking. In the concrete operational stage, individuals begin to think logically, though limited to specific objects. Finally, in the formal operational stage, individuals begin to reason abstractly, hypothetically, systematically, deductively, and logically.</p>
+      <p>Shinichi Kudo's character in Detective Conan has entered the formal operational stage, that of an individual capable of thinking abstractly, hypothetically, systematically, deductively, and logically. This is evident in Shinichi Kudo's ability to solve murder cases through a systematic process, beginning with forming hypotheses about the suspect, testing the possibility of alibis, and drawing the most logical conclusions based on his analysis. Shinichi Kudo is also capable of imagining scenarios that have not yet occurred and considering alternative solutions before reaching a decision. From a perspective of adolescent development, Shinichi Kudo's cognitive capacity not only draws him toward murder cases, but also enables him to process the complexity of those cases in a logical and systematic manner. It can therefore be understood that Shinichi Kudo's intense obsession or fascination with murder cases is a manifestation of the optimal cognitive development he possesses at the formal operational stage.</p>
+      <p>Moreover, Erik Erikson's theory of psychosocial development explains that adolescents are at the stage of Identity vs. Role Confusion. During this phase, adolescents will strive to answer fundamental questions about who they are and what they will become in the future. Successfully answering these fundamental questions leads the individual to develop a strong sense of self-identity, whereas failure can result in role confusion and a lack of direction in life. An individual's identity is formed through a lengthy process and is the result of exploring interests, values, and social roles.</p>
+      <p>John L. Holland complements Erikson's theory by explaining that an individual's career development tends to align with their self-identity or personality type. John L. Holland describes 6 personality types known as RIASEC. One of the personality types described is Investigative, which states that individuals are drawn to solving complex problems and engaging in deep thinking.</p>
+      <p>In the context of Shinichi Kudo's character, both theories illustrate the formation of his identity. In every episode of Detective Conan, Shinichi Kudo consistently identifies himself as a detective, indicating that he has successfully answered the fundamental question about himself and has formed a strong self-identity. This identity formation is also supported by his success in solving cases and the recognition he receives from his social environment. Shinichi Kudo also fits the Investigative personality type according to John L. Holland's theory. Thus, Shinichi Kudo's interest in solving cases is not merely a hobby, but also an integral part of his self-identity and personality tendency that will greatly influence the formation of his career in the future.</p>
+      <p>Shinichi Kudo's character, from the perspective of Guidance and Counseling, can be understood as an example of an adolescent experiencing optimal development across 3 aspects: environment, cognition, and career identity. Through Bandura's theory, it is clear that family modeling plays a major role in shaping his investigative interests from an early age. Then, through Jean Piaget's theory of cognitive development, the thinking capacity at the formal operational stage enables Shinichi Kudo to process the complexity of cases in an abstract, hypothetical, and systematic manner. Meanwhile, Erik Erikson's psychosocial theory and John L. Holland's career development theory demonstrate that his fascination has been integrated into a strong self-identity that is consistent with Shinichi Kudo's personality type. Thus, Shinichi's "obsession" with murder cases cannot be viewed as a negative tendency, but rather as the result of the mature integration of development between interests, abilities, and career direction. In the context of Guidance and Counseling, Shinichi Kudo serves as an illustration of how the potential of an adolescent, facilitated by the environment and supported by optimal cognitive capacity, can develop into a clear and purposeful identity commitment.</p>
+    </div>
+  </div>
+
+</body>
+</html>

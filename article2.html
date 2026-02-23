@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Walk Through The Forest – MyStory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --pink-mid: #f8bbd0;
+      --pink-deep: #e91e8c;
+      --pink-soft: #f48fb1;
+      --pink-pale: #fff0f5;
+      --text-dark: #3a1a2e;
+      --text-mid: #7a4a62;
+      --white: #ffffff;
+    }
+    body { font-family: 'Lato', sans-serif; background: var(--pink-pale); color: var(--text-dark); }
+    header {
+      position: sticky; top: 0; z-index: 100;
+      display: flex; align-items: center; padding: 18px 48px;
+      background: rgba(255,240,245,0.9); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--pink-mid);
+    }
+    .btn-back {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 28px; border-radius: 50px;
+      background: linear-gradient(135deg, var(--pink-soft), var(--pink-deep));
+      color: var(--white); font-family: 'Lato', sans-serif; font-size: 0.85rem;
+      font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      text-decoration: none; transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 16px rgba(233,30,140,0.25);
+    }
+    .btn-back:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(233,30,140,0.35); }
+    .btn-back svg { width: 16px; height: 16px; }
+    .article-wrap { max-width: 760px; margin: 60px auto 100px; padding: 0 24px; animation: fadeUp 0.6s ease both; }
+    @keyframes fadeUp { from { opacity:0; transform: translateY(30px); } to { opacity:1; transform: translateY(0); } }
+    .article-tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pink-deep); margin-bottom: 16px; display: block; }
+    .article-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; line-height: 1.2; color: var(--text-dark); margin-bottom: 24px; }
+    .article-meta { display: flex; align-items: center; gap: 20px; font-size: 0.85rem; color: var(--text-mid); margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--pink-mid); }
+    .article-img { width: 100%; border-radius: 20px; height: 400px; object-fit: cover; margin-bottom: 44px; box-shadow: 0 8px 40px rgba(233,30,140,0.15); }
+    .article-body p { font-size: 1.05rem; line-height: 1.9; color: var(--text-dark); margin-bottom: 24px; font-weight: 300;text-align: justify; }
+    .article-body p:first-child::first-letter { font-family: 'Playfair Display', serif; font-size: 4rem; font-weight: 700; color: var(--pink-deep); float: left; line-height: 0.8; margin-right: 12px; margin-top: 8px; }
+    @media (max-width: 600px) { header { padding: 14px 20px; } .article-img { height: 220px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="stories.html" class="btn-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      Kembali
+    </a>
+  </header>
+  <div class="article-wrap">
+    <span class="article-tag">Chapter II</span>
+    <h1 class="article-title">Why Does Anis in “Andai Ibu Tidak Menikah dengan Ayah” Become the Emotional Shield of Her Family?</h1>
+    <div class="article-meta">
+      <span>📅 23 Februari 2026</span>
+      <span>✍️ By: Kirania Zakiyyah Maharani</span>
+    </div>
+    <img class="article-img" src="andai.jpg" />
+    <div class="article-body">
+      <p>One of the Indonesian family drama films titled “Andai Ibu Tidak Menikah dengan Ayah” directed by Kuntz Agus successfully attracted major attention during its screening. The film was first released in theaters on August 23, 2025 and managed to reach a total of 878,268 viewers. In general, this film tells the story from the perspective of Alin, played by Amanda Rawles, who has to return to her hometown because her college scholarship is under threat. While staying at home, Alin begins to realize the strained relationship between her father and mother due to her father’s neglectful behavior, which forces her mother to struggle alone to provide for the family. At the same time, Alin finds her mother’s old diary containing her mother’s sacrifices and dreams in the past, which leads Alin to wonder, what if her mother had not married her father?</p>
+      <p>However, besides Alin’s character, there is one supporting character who is interesting to analyze. That character is Anis, Alin’s older sister and the first child in their family. Anis is portrayed as having failed in her marriage and having one young child. She is also the one who gives up all her dreams so that her younger siblings can pursue higher education. Therefore, Anis cannot simply be seen as an ordinary supporting character, but as a character who holds deeper emotional and psychological layers, even more complex than Alin as the main character. Anis represents the firstborn child who grows up in a family with a distant relationship dynamic, where every day she has to see her father rarely present for the family, while her mother struggles intensely just to fulfill basic needs. This background shapes Anis into someone who appears indifferent, tough, and easily triggered emotionally, which can be further understood from the perspective of Guidance and Counseling.</p>
+      <p>One theory that supports this analysis is Family Systems Theory proposed by Murray Bowen. Bowen explains that a family is an emotional unit, meaning each individual in the family influences and is influenced by other members. He emphasizes that patterns of behavior among family members can be transmitted from one generation to another. Bowen also classifies eight main concepts in his theory, including differentiation of self, triangulation, family projection process, emotional cutoff, multigenerational transmission process, societal regression, and emotional fusion.</p>
+      <p>In Anis’s character, she shows tendencies toward three main concepts explained by Bowen. The first concept is triangulation, which explains that conflict between two people often involves a third person and forms a triangle relationship. In her family system, Anis becomes the third party who is drawn into the conflict between her father and mother. This means that Anis unconsciously enters the emotional triangle between her parents, so she can no longer stay neutral and is clearly portrayed as always taking her mother’s side.</p>
+      <p>The second concept is the family projection process, which explains that parents may project their anxiety onto their children and influence their development. This can be clearly seen in Anis’s indifferent and harsh behavior because unconsciously she inherits the anxiety experienced by her mother. Anis often sees her mother struggling alone, feeling pressured, and needing protection. As a result, Anis unconsciously feels that she must become her mother’s protector. Consequently, she grows up carrying an emotional burden that is not entirely hers.</p>
+      <p>The third concept is emotional fusion, which explains that personal boundaries become blurred and disturb healthy self functioning. This is also evident in Anis’s character, as she is always the closest person to her mother, so her emotional identity seems to merge with her mother. As a result, when her mother is hurt by her father, Anis becomes the first person to get angry. Likewise, when her mother is accused of having an affair by Alin, Anis becomes the front line in defending her. This pattern happens because Anis sees her mother’s pain as her own pain.</p>
+      <p>These three concepts shape Anis into someone who shows tendencies of parentification. This phenomenon occurs when a child takes on roles and responsibilities that should be carried out by the parents, but are not fulfilled due to an imbalance in the family role structure. This situation makes Anis feel that she has to grow up faster in order to protect her mother from her father. That is why when Alin accuses their mother of having an affair, Anis responds explosively as a reflection of the emotional loyalty she has built for years to protect her mother.</p>
+      <p>In addition, there is Attachment Theory proposed by John Bowlby. This theory explains that children’s behavior patterns are influenced by the sense of safety and comfort provided by their parents. According to Bowlby, children can develop secure attachment or fall into insecure attachment such as avoidant, ambivalent, or disorganized. The presence of a father who is inconsistent, angry, and less responsive makes it possible for Anis to develop insecure attachment toward her father. As a result, Anis builds an emotional wall to protect herself from her father, which explains why she is often temperamental toward him. On the other hand, because Anis sees her mother struggling and getting hurt every day, it is possible that she develops anxious ambivalent attachment in her relationship with her mother. This makes Anis emotionally merge with her mother and show extreme and explosive defense to protect her mother from further pain.</p>
+      <p>Furthermore, the theory of emotion regulation explained by James J. Gross states that emotion regulation is the way individuals manage, control, and even transform the emotions they experience. Gross proposes two main strategies, namely Cognitive Reappraisal and Expressive Suppression. Cognitive Reappraisal is a healthier way of regulating emotions by trying to see a different perspective before emotions escalate. Meanwhile, Expressive Suppression is a less healthy strategy because individuals try to suppress or hold back their emotions, and these emotions may later appear in a more extreme form, such as disproportionate anger.</p>
+      <p>In Anis’s character, she is portrayed as someone who is easily angry, defensive, tough, and has difficulty controlling herself when conflict arises. Based on Gross’s theory, it is likely that Anis applies a less healthy emotion regulation strategy. Instead of using Cognitive Reappraisal to understand the situation more calmly, Anis appears more reactive and directly expresses her anger. This anger can be understood as a secondary emotion that covers more vulnerable primary emotions, such as disappointment, fear of losing her mother, and unresolved childhood wounds. Therefore, Anis’s anger is not merely a matter of temperament, but a coping mechanism to protect herself from deeper emotional pain.</p>
+      <p>Through the film “Andai Ibu Tidak Menikah dengan Ayah”, Anis can be understood as a product of an emotionally unbalanced family system. From the perspective of Family Systems Theory by Murray Bowen, it can be seen how Anis is trapped in patterns of triangulation, projection of anxiety, and emotional fusion that shape her tendency toward parentification. Attachment Theory by John Bowlby clarifies that her insecure relationship with her father and her anxious attachment to her mother strengthen her role as the emotional protector of the family. Meanwhile, the theory of emotion regulation by James J. Gross helps explain that Anis’s anger is not her main emotion, but a less adaptive form of regulation to cover deeper wounds, fears, and disappointment. In the end, Anis becomes the emotional shield of her family not because she wants to be strong, but because the family situation forces her to grow up too fast and carry emotional burdens that should not have been hers alone.</p>
+    </div>
+  </div>
+</body>
+</html>

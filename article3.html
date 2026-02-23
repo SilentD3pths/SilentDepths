@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waves of New Horizons – MyStory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --pink-mid: #f8bbd0; --pink-deep: #e91e8c; --pink-soft: #f48fb1; --pink-pale: #fff0f5; --text-dark: #3a1a2e; --text-mid: #7a4a62; --white: #ffffff; }
+    body { font-family: 'Lato', sans-serif; background: var(--pink-pale); color: var(--text-dark); }
+    header { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; padding: 18px 48px; background: rgba(255,240,245,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--pink-mid); }
+    .btn-back { display: inline-flex; align-items: center; gap: 8px; padding: 10px 28px; border-radius: 50px; background: linear-gradient(135deg, var(--pink-soft), var(--pink-deep)); color: var(--white); font-family: 'Lato', sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; box-shadow: 0 4px 16px rgba(233,30,140,0.25); }
+    .btn-back:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(233,30,140,0.35); }
+    .btn-back svg { width: 16px; height: 16px; }
+    .article-wrap { max-width: 760px; margin: 60px auto 100px; padding: 0 24px; animation: fadeUp 0.6s ease both; }
+    @keyframes fadeUp { from { opacity:0; transform: translateY(30px); } to { opacity:1; transform: translateY(0); } }
+    .article-tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--pink-deep); margin-bottom: 16px; display: block; }
+    .article-title { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; line-height: 1.2; color: var(--text-dark); margin-bottom: 24px; }
+    .article-meta { display: flex; align-items: center; gap: 20px; font-size: 0.85rem; color: var(--text-mid); margin-bottom: 36px; padding-bottom: 24px; border-bottom: 1px solid var(--pink-mid); }
+    .article-img { width: 100%; border-radius: 20px; height: 400px; object-fit: cover; margin-bottom: 44px; box-shadow: 0 8px 40px rgba(233,30,140,0.15); }
+    .article-body p { font-size: 1.05rem; line-height: 1.9; color: var(--text-dark); margin-bottom: 24px; font-weight: 300; text-align: justify;}
+    .article-body p:first-child::first-letter { font-family: 'Playfair Display', serif; font-size: 4rem; font-weight: 700; color: var(--pink-deep); float: left; line-height: 0.8; margin-right: 12px; margin-top: 8px; }
+    @media (max-width: 600px) { header { padding: 14px 20px; } .article-img { height: 220px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="stories.html" class="btn-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      Kembali
+    </a>
+  </header>
+  <div class="article-wrap">
+    <span class="article-tag">Article III</span>
+    <h1 class="article-title">???</h1>
+    <div class="article-meta">
+      <span>📅 ??? </span>
+      <span>✍️ By: ??? </span>
+    </div>
+    <img class="article-img" src="hitam.jpg" />
+    <div class="article-body">
+      <p>???</p>
+    </div>
+  </div>
+</body>
+</html>
